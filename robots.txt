@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: /sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
+
+# Allow access to CSS and JS files
+Allow: /css/
+Allow: /js/
+Allow: /assets/
+
+# Block any admin or private directories (none in this case)
+# Disallow: /admin/
+
+# Yandex specific directives for Kazakhstan market
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 1
+
+# Google specific directives
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
